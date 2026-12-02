@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS claims(id INTEGER PRIMARY KEY,user_id INTEGER REFEREN
 CREATE TABLE IF NOT EXISTS appointments(id INTEGER PRIMARY KEY,user_id INTEGER REFERENCES users(id),service TEXT,day TEXT,slot TEXT,item_id INTEGER REFERENCES found_items(id),notes TEXT,status TEXT DEFAULT 'SCHEDULED',checked_in_at TEXT,called_at TEXT);
 CREATE TABLE IF NOT EXISTS walk_ins(id INTEGER PRIMARY KEY,user_id INTEGER REFERENCES users(id),service TEXT,item_id INTEGER REFERENCES found_items(id),notes TEXT,status TEXT DEFAULT 'WAITING',created TEXT DEFAULT CURRENT_TIMESTAMP,called_at TEXT);
 CREATE TABLE IF NOT EXISTS config(key TEXT PRIMARY KEY);''')
-        if not c.execute("SELECT 1 FROM config WHERE key='seed'").fetchone():
+        if os.environ.get('CAMPUS_SEED_SAMPLE_DATA', '1') == '1' and not c.execute("SELECT 1 FROM config WHERE key='seed'").fetchone():
             c.executemany('INSERT INTO found_items(name,category,location,description) VALUES(?,?,?,?)',[('Blue Water Bottle','Personal','Library','Blue reusable bottle'),('Black Backpack','Bags','Student Center','Black backpack'),('Silver Keys','Keys','Parking lot','Silver key ring')]); c.execute("INSERT INTO config VALUES('seed')")
         email=os.environ.get('CAMPUS_STAFF_EMAIL','staff@campus.local').lower(); pw=os.environ.get('CAMPUS_STAFF_PASSWORD')
         if not c.execute('SELECT 1 FROM users WHERE role=\'staff\'').fetchone():
