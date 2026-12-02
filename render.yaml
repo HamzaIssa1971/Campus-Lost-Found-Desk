@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: campus-lost-found-desk
+    runtime: python
+    plan: starter
+    buildCommand: python -m py_compile web/server.py
+    startCommand: python web/server.py --host 0.0.0.0 --port "$PORT"
+    healthCheckPath: /api/health
+    disk:
+      name: campus-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: CAMPUS_DB
+        value: /var/data/campus_lost_found.db
+      - key: CAMPUS_SECURE_COOKIE
+        value: "1"
+      - key: CAMPUS_SEED_SAMPLE_DATA
+        value: "0"
+      - key: CAMPUS_STAFF_PASSWORD
+        generateValue: true
