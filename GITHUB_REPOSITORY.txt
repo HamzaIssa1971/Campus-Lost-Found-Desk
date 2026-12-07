@@ -1,15 +1,7 @@
 GitHub Repository Link:
-https://github.com/<YOUR_USERNAME>/<YOUR_REPOSITORY_NAME>
+https://github.com/HamzaIssa1971/Campus-Lost-Found-Desk
 
-How to push this project to GitHub:
-1. Create a new empty repository on GitHub (do not initialize with README).
-2. In this folder, run:
-   git init
-   git add .
-   git commit -m "Campus Lost & Found Desk website and final project docs"
-   git branch -M main
-   git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPOSITORY_NAME>.git
-   git push -u origin main
-3. Replace the placeholder URL at the top of this file with your actual GitHub repository URL.
-4. Rebuild the submission zip:
-   zip Final_Project_Submission.zip FINAL_PRD.md GITHUB_REPOSITORY.txt PROJECT_CHECKLIST.md DEVELOPMENT_LOG.md
+Repository:
+HamzaIssa1971/Campus-Lost-Found-Desk
+
+This repository contains the Campus Lost & Found Desk final project, including the web application, project documentation, testing files, and final submission materials.
