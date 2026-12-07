@@ -4,7 +4,7 @@
 **Project Folder:** `CampusLostFound_NetBeans_FIXED`  
 **Date:** November 30, 2026  
 **Authors:** Group Submission (add group member names before final submission)  
-**GitHub Repository:** See `GITHUB_REPOSITORY.txt` (add your repository URL before submitting)
+**GitHub Repository:** https://github.com/HamzaIssa1971/Campus-Lost-Found-Desk
 
 ---
 
