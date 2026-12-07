@@ -1,7 +1,8 @@
 # Project Checklist
 
 **Project:** Campus Lost & Found Desk (Web Portal + NetBeans Core)  
-**Last Updated:** 2026-11-30
+**Last Updated:** 2026-12-07  
+**GitHub Repository:** https://github.com/HamzaIssa1971/Campus-Lost-Found-Desk
 
 ---
 
@@ -33,12 +34,14 @@
 - [x] One-command startup script (`run_website.sh`)
 
 ## 4. Testing & Verification
-- [x] Automated in-process API test suite covering all 15 core functions (overview, slots, appointment booking, rescheduling, check-in, walk-in tickets & leave queue, found/lost items, smart matches, claims, return, `call-next`, analytics, and CSV export)
-- [x] End-to-end live browser verification at `http://127.0.0.1:8080` across all 6 views with zero console errors
+- [x] Automated in-process API test suite covering all 15 core functions
+- [x] End-to-end live browser verification across all 6 views with zero console errors
 
 ## 5. Final Submission Deliverables
 - [x] Final PRD created (`FINAL_PRD.md`)
 - [x] `PROJECT_CHECKLIST.md` created
 - [x] `DEVELOPMENT_LOG.md` created
-- [ ] Push project to GitHub and record the live URL in `GITHUB_REPOSITORY.txt`
-- [ ] Add group member names to `FINAL_PRD.md` and submit the final `.zip` archive
+- [x] Project pushed to GitHub: https://github.com/HamzaIssa1971/Campus-Lost-Found-Desk
+- [x] GitHub repository URL recorded in `GITHUB_REPOSITORY.txt`
+- [ ] Add group member names to `FINAL_PRD.md` if required by the instructor
+- [ ] Submit the final `.zip` archive
